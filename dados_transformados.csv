@@ -1,0 +1,4 @@
+id,produto,preco,quantidade,valor_total,imposto,valor_final
+1,Notebook,3500,2,7000,700.0,7700.0
+3,Teclado,150,3,450,45.0,495.0
+4,Monitor,900,1,900,90.0,990.0
